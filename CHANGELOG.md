@@ -1,3 +1,33 @@
+## 1.9.0 (December 14, 2026)
+
+<!-- release-prep build/test: start -->
+* Build with Go v1.27.5 (from 1.27.4)
+<!-- release-prep build/test: end -->
+
+DEPENDENCY UPDATES:
+
+* Bump ubi10/ubi-minimal from 1795197047 to 1796161859 ([#602](https://github.com/hashicorp/vault-csi-provider/pull/602))
+* Bump github.com/aws/aws-sdk-go-v2 from 1.48.1 to 1.48.2 ([#601](https://github.com/hashicorp/vault-csi-provider/pull/601))
+* Bump github.com/aws/aws-sdk-go-v2/service/sts from 1.53.1 to 1.53.2 ([#601](https://github.com/hashicorp/vault-csi-provider/pull/601))
+* Bump hashicorp/actions-docker-build from 2.2.1 to 2.3.0 ([#599](https://github.com/hashicorp/vault-csi-provider/pull/599))
+* Bump hashicorp/actions-generate-metadata from 1.3.0 to 1.3.1 ([#599](https://github.com/hashicorp/vault-csi-provider/pull/599))
+
+<!-- release-prep changes: start -->
+* Bump Node.js from 26.13.1 to 26.15.0 in .github/workflows/tests.yaml
+* Bump VAULT_HELM_VERSION from 0.34.1 to 0.35.0 in Makefile
+* Bump hashicorp/vault-csi-provider from 1.8.0 to 1.9.0 in deployment/vault-csi-provider.yaml
+* Bump hashicorp/vault-csi-provider from 1.8.0 to 1.9.0 in manifest_staging/deployment/vault-csi-provider.yaml
+* Updated dependencies
+  * github.com/aws/aws-sdk-go-v2 v1.48.2 -> v1.49.1
+  * github.com/aws/aws-sdk-go-v2/service/sts v1.53.2 -> v1.56.1
+  * google.golang.org/grpc v1.85.0 -> v1.86.0
+  * k8s.io/api v0.37.3 -> v0.37.4
+  * k8s.io/apimachinery v0.37.3 -> v0.37.4
+  * k8s.io/client-go v0.37.3 -> v0.37.4
+  * k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab -> v0.0.0-20261209134722-0fdc4ec4e9cd
+  * github.com/golangci/golangci-lint/v2 v2.15.0 -> v2.16.0 in /tools
+<!-- release-prep changes: end -->
+
 ## 1.8.0 (November 26, 2026)
 
 <!-- release-prep build/test: start -->
