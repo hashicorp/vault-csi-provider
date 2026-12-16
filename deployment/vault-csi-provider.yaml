@@ -96,7 +96,7 @@ spec:
       tolerations:
       containers:
         - name: provider-vault-installer
-          image: hashicorp/vault-csi-provider:1.8.0
+          image: hashicorp/vault-csi-provider:1.9.0
           imagePullPolicy: Always
           args:
             - -endpoint=/provider/vault.sock
