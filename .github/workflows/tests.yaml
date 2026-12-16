@@ -5,7 +5,7 @@ on: [push, workflow_dispatch]
 env:
   KIND_VERSION: "v0.33.0"
   BATS_VERSION: "1.13.0"
-  NODE_VERSION: "26.13.1"
+  NODE_VERSION: "26.15.0"
   TARBALL_FILE: vault-csi-provider.docker.tar
   UBI_ARTIFACT: vault-csi-provider-ubi
   UBI_TARBALL_FILE: vault-csi-provider-ubi.docker.tar
